@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    
+    
+}
+nav{
+    height: 70px;
+    width: 100vw;
+    background-color:black;
+    padding: 10px 10px;
+    display: flex;
+
+    
+}
+
+.left{
+    height: 100%;
+    width: 20%;
+    display:flex ;
+    align-items: center;
+    justify-content: center;
+    
+   
+    
+}
+
+
+.left>div{
+    height: 100%;
+    width: 50%; 
+    font-size: 30px;
+    font-weight: 300px;
+    color: white;
+     display:flex ;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+
+
+.left>div {
+   font-family: "Sixtyfour", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "BLED" 0,
+    "SCAN" 0;
+}
+
+.right{
+    height: 100%;
+    width: 1150px; 
+    /* background: pink; */
+    font-size: 30px;
+    font-weight: 300px;
+    display:flex ;
+    align-items: center;
+    justify-content: right;
+    padding-right: 100px;
+    
+}
+.right>div:first-child{
+    /* background-color: blue; */
+    height: 100%;
+    width: 100px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.right>div:first-child>span{
+    height: 100%;
+    width: 80px;
+    /* padding-left:30px ; */
+    padding: 10px ;
+    color: white;
+    /* background-color: yellow; */
+    font-size: 20px;
+    font-weight: 300px;
+   
+
+}
+.right>div:nth-child(2){
+    /* background-color: blue; */
+    height: 100%;
+    width: 100px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.right>div:nth-child(2)>span{
+    height: 100%;
+    width: 85px;
+    padding: 10px ;
+    color: white;
+    /* background-color: yellow; */
+    font-size: 20px;
+    font-weight: 300px;
+   
+
+}
+.right>div:nth-child(3){
+    /* background-color: blue; */
+    height: 100%;
+    width: 100px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.right>div:nth-child(3)>span{
+    height: 100%;
+    width: 85px;
+    padding: 10px ;
+    color: white;
+    /* background-color: yellow; */
+    font-size: 20px;
+    font-weight: 300px;
+   
+
+}
+
+.right>div:nth-child(4){
+     /* background-color: blue;  */
+    height: 100%;
+    width: 100px;
+    padding-left: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.right>div:nth-child(4)>span{
+    height: 100%;
+    width: 85px;
+    padding: 10px ;
+    color: white;
+    /* background-color: yellow; */
+    font-size: 20px;
+    font-weight: 300px;
+   
+
+}
+
+.right>div:nth-child(5){
+    /* background-color: blue; */
+    height: 100%;
+    width: 100px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.right>div:nth-child(5)>span{
+    height: 100%;
+    width: 85px;
+    padding: 10px ;
+    color: white;
+    /* background-color: yellow; */
+    font-size: 20px;
+    font-weight: 300px;
+   
+
+}
+.right>div:nth-child(6){
+    /* background-color: blue; */
+    height: 100%;
+    width: 100px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.right>div:nth-child(6)>span{
+    
+    height: 100%;
+    width: 85px;
+    padding: 10px ;
+    color: white;
+    /* background-color: yellow; */
+    font-size: 20px;
+    font-weight: 300px;
+   
+
+}
+.button{
+    /* background-color: red; */
+    height: 100%;
+    width: 150px;
+    color: white;
+    
+}
+.button>button{
+    background-color: white;
+    color: black;
+    height: 100%;
+    width: 170px;
+border-radius: 30px;
+ font-size: 20px;
+    font-weight: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px 200px 13px 30px ;
+}
+.logo{
+    height: 80%;
+    width: 40px;
+    background-color:black;
+    color: black;
+    display: inline-block;
+    border-radius: 100%;
+    /* padding-left: 30px; */
+    fill: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        /* background-color: red; */
+    height: 100vh;
+    width: 100vw
+   
+
+}
+.body> div{
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    width: 400px;
+    background-color: blue;
+}
